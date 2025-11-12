@@ -1,0 +1,7 @@
+document.addEventListener("DOMContentLoaded", () => {
+    setTimeout(() => {
+        if (window?.wpseoScriptData?.metabox && window?.yoastSeoBaseSiteUrl?.base_url) {
+            window.wpseoScriptData.metabox.base_url = window.yoastSeoBaseSiteUrl.base_url;
+        }
+    }, 100);
+});
